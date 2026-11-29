@@ -1,0 +1,14 @@
+.git
+.idea
+.codex
+node_modules
+vendor
+.env*
+auth.json
+database/*.sqlite*
+public/build
+public/hot
+public/fonts-manifest.dev.json
+bootstrap/cache/*.php
+storage
+tests

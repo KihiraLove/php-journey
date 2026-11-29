@@ -1,0 +1,16 @@
+services:
+    app:
+        build: .
+        image: php-gallery:local
+
+        env_file:
+            - .env.production
+
+        ports:
+            - "127.0.0.1:8080:80"
+
+        volumes:
+            - gallery_storage:/app/storage
+
+volumes:
+    gallery_storage:
